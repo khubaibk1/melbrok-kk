@@ -1,0 +1,39 @@
+"use client"
+
+import { Button } from "@/components/ui/button"
+
+export default function ContactHero() {
+  return (
+    <section className="relative min-h-[500px] flex items-center justify-start px-6 md:px-12 lg:px-24 overflow-hidden pt-32">
+      <div 
+        className="absolute inset-0 z-0"
+        style={{
+          backgroundImage: "url('/71-background-3.png')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      />
+      <div className="absolute inset-0 bg-black/40 z-0" />
+      
+      <div className="relative z-10 max-w-2xl">
+        <h1 className="text-5xl md:text-6xl font-bold mb-6">
+          Contact Us Easily<br />Online
+        </h1>
+        <p className="text-gray-300 text-lg mb-8 max-w-md">
+          Start your path to psychological wellness with our thoroughly selected specialists.
+        </p>
+        
+        <div className="flex flex-col sm:flex-row gap-6 items-start">
+          <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-6 rounded-full text-base">
+            + More About Us
+          </Button>
+          
+          <div>
+            <p className="text-sm text-gray-400 mb-1">Give Us a Call:</p>
+            <p className="text-xl font-semibold">+ 923225630893</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

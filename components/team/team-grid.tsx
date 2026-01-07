@@ -12,19 +12,24 @@ export default function TeamGrid() {
 
   const team = [
     {
-      name: "Ethan White",
-      role: "AI Solutions Architect",
-      image: "/71-profile-1-768x934.png"
+      name: "Khubaib Khalid",
+      role: "AI Development Lead",
+      image: "/ai-engineer.jpeg"
     },
     {
-      name: "Maya Brooks",
-      role: "Lead UX/UI Designer",
-      image: "/71-profile-2-768x934.png"
+      name: "Zohaib Khalid",
+      role: "Web Development Lead",
+      image: "/web-lead.jpeg"
     },
     {
-      name: "Ryan Chen",
-      role: "Full-Stack Developer",
-      image: "/71-profile-3-768x934.png"
+      name: "Abdul Rafay",
+      role: "App Development Lead",
+      image: "/flutter-developer.jpeg"
+    },
+    {
+      name: "Waleed Alam",
+      role: "Marketing Lead",
+      image: "/marketing-lead.jpeg"
     },
     {
       name: "Liam Carter",
@@ -69,13 +74,13 @@ export default function TeamGrid() {
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
-              <div className="relative rounded-2xl overflow-hidden bg-gray-900">
+              <div className="relative rounded-2xl overflow-hidden bg-gray-900 h-[400px]">
                 <Image
                   src={member.image}
                   alt={member.name}
                   width={768}
                   height={934}
-                  className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <div className="absolute bottom-6 left-6 right-6 flex gap-3">

@@ -13,7 +13,7 @@ export default function Testimonials() {
   const testimonials = [
     {
       type: "text",
-      text: "Melbrok Technologies took our rough concept and turned it into a polished SaaS product in just 8 weeks. The speed and quality blew us away!",
+      text: "Melbrok Solutions took our rough concept and turned it into a polished SaaS product in just 8 weeks. The speed and quality blew us away!",
       author: "Alex Carter, Founder of TaskFly",
       rating: 5
     },
@@ -29,7 +29,7 @@ export default function Testimonials() {
     },
     {
       type: "text",
-      text: "Melbrok Technologies turned our scattered idea into a polished MVP in under two months. The AI-driven workflow saved us months of trial and error.",
+      text: "Melbrok Solutions turned our scattered idea into a polished MVP in under two months. The AI-driven workflow saved us months of trial and error.",
       author: "Sofia Patel, Co-Founder of EcoLink",
       rating: 5
     },

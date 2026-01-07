@@ -55,7 +55,7 @@ export default function CTA() {
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              With Melbrok Technologies, you don't just build faster — you build smarter.<br />
+              With Softy Solutions, you don't just build faster — you build smarter.<br />
               Let's make your launch unforgettable.
             </motion.p>
 
@@ -65,22 +65,24 @@ export default function CTA() {
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
               transition={{ duration: 0.8, delay: 0.5 }}
             >
-              <motion.button
-                className="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all flex items-center justify-center gap-2"
+              <motion.a
+                href="/contact"
+                className="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
                 <ArrowRight size={18} />
                 Get Started Now
-              </motion.button>
-              <motion.button
-                className="px-8 py-3 border border-white text-white rounded-lg font-semibold hover:bg-white/10 transition-all flex items-center justify-center gap-2"
+              </motion.a>
+              <motion.a
+                href="/contact"
+                className="px-8 py-3 border border-white text-white rounded-lg font-semibold hover:bg-white/10 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
                 <ArrowRight size={18} />
                 Schedule a Demo
-              </motion.button>
+              </motion.a>
             </motion.div>
           </motion.div>
         </div>
@@ -95,17 +97,17 @@ export default function CTA() {
           >
             {/* Footer Links */}
             <div className="flex flex-wrap justify-center gap-8 mb-8 text-sm">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">About Us</a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">Our Services</a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">Blog Page</a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">Shop</a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">Contacts</a>
+              <a href="/about" className="text-gray-400 hover:text-white transition-colors cursor-pointer">About Us</a>
+              <a href="/#services" className="text-gray-400 hover:text-white transition-colors cursor-pointer">Our Services</a>
+              <a href="/blog" className="text-gray-400 hover:text-white transition-colors cursor-pointer">Blog Page</a>
+              <a href="/shop" className="text-gray-400 hover:text-white transition-colors cursor-pointer">Shop</a>
+              <a href="/contact" className="text-gray-400 hover:text-white transition-colors cursor-pointer">Contacts</a>
             </div>
 
             {/* Copyright & Social */}
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
               <p className="text-gray-500 text-sm">
-                This is a sample website - cmsmasters © 2025 - All Rights Reserved
+               Melbrok © 2026 - All Rights Reserved
               </p>
               <div className="flex gap-4">
                 <a href="#" className="text-gray-400 hover:text-white transition-colors">

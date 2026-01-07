@@ -7,6 +7,12 @@ import { ArrowRight } from "lucide-react"
 
 const cases = [
   {
+    title: "Sellvia",
+    category: "E-commerce Platform",
+    description: "Complete e-commerce solution with inventory management and analytics",
+    tags: ["React", "Node.js", "MongoDB"],
+  },
+  {
     title: "E-Commerce Platform",
     category: "Web Development",
     description: "Built a scalable e-commerce platform that increased sales by 250%",
@@ -23,12 +29,6 @@ const cases = [
     category: "Full Stack",
     description: "Created an analytics dashboard for real-time data visualization",
     tags: ["Next.js", "PostgreSQL", "Recharts"],
-  },
-  {
-    title: "AI Chatbot System",
-    category: "AI Integration",
-    description: "Integrated advanced AI for customer support automation",
-    tags: ["LLM API", "NLP", "Python"],
   },
 ]
 

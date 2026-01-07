@@ -65,7 +65,7 @@ export default function Companies() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
         >
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-light text-white mb-12 leading-relaxed" style={{ fontFamily: 'Georgia, serif' }}>
+           <h2 className="text-3xl md:text-4xl lg:text-5xl font-light text-white mb-12 leading-relaxed" style={{ fontFamily: 'Georgia, serif' }}>
             At Melbrok Technologies, we harness AI-assisted design, development, and testing to help startups move from idea to launch up to{" "}
             <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent font-bold">
               3x faster
@@ -73,13 +73,14 @@ export default function Companies() {
             than traditional agencies.
           </h2>
 
-          <motion.button
-            className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg hover:shadow-blue-500/30 text-lg"
+          <motion.a
+            href="/contact"
+            className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg hover:shadow-blue-500/30 text-lg cursor-pointer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             → Find Out More
-          </motion.button>
+          </motion.a>
         </motion.div>
       </div>
     </section>

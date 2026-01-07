@@ -3,16 +3,16 @@ import { ArrowRight } from "lucide-react"
 export default function AllLocations() {
   const locations = [
     {
-      name: "World Trade Center",
+      name: "Apple Valley",
       image: "/71-contacts-1.png",
-      address: "World Trade Center, Giga Mall, Islamabad, Pakistan",
+      address: "14050 Florence Trail Apple Valley, MN 55124",
       hours: "Monday - Sunday, 9am – 7pm EST"
     },
     {
-      name: "World Trade Center",
+      name: "White Bear Lake",
       image: "/71-contacts-2.png",
-      address: "World Trade Center, Giga Mall, Islamabad, Pakistan",
-      hours: "Monday - Sunday, 9am – 9pm EST"
+      address: "2401 East Buffalo St. White Bear Lake, MN 55110",
+      hours: "Monday - Sunday, 9am – 7pm EST"
     }
   ]
 

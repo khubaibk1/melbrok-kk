@@ -7,16 +7,16 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm gap-4">
           <p>© 2025 Melbrok Technologies. All rights reserved.</p>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/about" className="hover:text-white transition-colors cursor-pointer">
               About Us
             </a>
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/#services" className="hover:text-white transition-colors cursor-pointer">
               Services
             </a>
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/contact" className="hover:text-white transition-colors cursor-pointer">
               Contact
             </a>
-            <a href="#" className="hover:text-white transition-colors">
+            <a href="/privacy" className="hover:text-white transition-colors cursor-pointer">
               Privacy Policy
             </a>
           </div>

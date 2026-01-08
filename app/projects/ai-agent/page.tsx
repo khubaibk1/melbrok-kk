@@ -82,6 +82,7 @@ export default function AIAgentPage() {
             <h2 className="text-4xl md:text-5xl font-bold mb-4">Intelligent Recruitment Assistant</h2>
             <p className="text-xl text-gray-400">Powered by real-time data scraping and AI intelligence</p>
           </div>
+          {/* /khubaib watch this */}
 
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-[#111] p-8 rounded-2xl border border-gray-800 text-center">

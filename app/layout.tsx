@@ -73,12 +73,26 @@ export const metadata: Metadata = {
     "technology partner",
     "digital solutions provider"
   ],
+
+   icons: {
+    icon: "/favicon.ico", // Ensure you have this file in your 'public' folder
+    shortcut: "/favicon.ico",
+    apple: "https://www.melbrok.com/melbrok-icon.png", // Optional, for iPhones
+  },
   openGraph: {
     title: "Melbrok Technologies - Leading IT & AI Solutions",
     description:
       "Melbrok Technologies delivers next-level IT services including AI solutions, web development, app development, cybersecurity, cloud computing, and enterprise technology.",
     url: "https://melbrok.com",
     siteName: "Melbrok Technologies",
+     images: [
+      {
+        url: 'https://www.melbrok.com/melbrok-icon.png', // Ideally add an OG image too
+        width: 1200,
+        height: 630,
+        alt: 'Melbrok Technologies Banner',
+      },
+    ],
     type: "website"
   },
   robots: {

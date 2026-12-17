@@ -23,8 +23,6 @@ export const metadata: Metadata = {
     "Melbrok Digital Agency",
     "Melbrook Technologies", 
     "Melbrook Tech",
-    "Melbrok Pakistan",
-    "Melbrok Dubai",
 
     // IT / Tech Terms
     "IT services",

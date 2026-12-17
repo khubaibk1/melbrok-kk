@@ -12,19 +12,24 @@ export default function TeamGrid() {
 
   const team = [
     {
+      name: "Muhammad Khalid",
+      role: "Chief Executive Officer",
+      image: "/muhammad-khalid.jpeg"
+    },
+    {
       name: "Khubaib Khalid",
-      role: "AI Development Lead",
-      image: "/ai-engineer.jpeg"
+      role: "Chief Technology Officer",
+      image: "/khubaib-khalid.jpeg"
     },
     {
       name: "Zohaib Khalid",
-      role: "Web Development Lead",
-      image: "/web-lead.jpeg"
+      role: "AI Development Lead",
+      image: "/zohaib-khalid.jpeg"
     },
     {
       name: "Abdul Rafay",
-      role: "App Development Lead",
-      image: "/flutter-developer.jpeg"
+      role: "Web & App Development Lead",
+      image: "/abdul-rafay.jpeg"
     },
     {
       name: "Waleed Alam",

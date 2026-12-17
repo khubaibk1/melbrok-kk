@@ -8,12 +8,12 @@ import Link from "next/link"
 const projects = [
    {
     id: 1,
-    title: "Sellvia",
-    category: "E-commerce Platform",
-    description: "Complete e-commerce solution with inventory management and analytics",
-    image: "/sellvia.png",
-    tags: ["React", "Node.js", "MongoDB"],
-    link: "/projects/sellvia",
+    title: "Melbro",
+    category: "AI Voice Agents",
+    description: "Private AI voice agents that talk, book and sell in English and Urdu",
+    image: "/melbro.jpg",
+    tags: ["Voice AI", "Next.js", "Spline 3D"],
+    link: "/projects/melbro",
   },
    {
     id: 2,
@@ -35,12 +35,12 @@ const projects = [
   },
   {
     id: 4,
-    title: "Woodmart",
-    category: "Modern E-commerce", 
-    description: "All category modern ecommerce project with comprehensive features",
-    image: "/ecommerce.png",
-    tags: ["React", "E-commerce", "Modern UI"],
-    link: "/projects/woodmart",
+    title: "Techinhouse",
+    category: "Smart Home Website",
+    description: "Cinematic smart-home website with full-screen video scenes for every system",
+    image: "/techinhouse.jpg",
+    tags: ["Next.js", "Video", "Smart Home"],
+    link: "/projects/techinhouse",
   },
  
  

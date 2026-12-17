@@ -255,10 +255,10 @@ export default function WoodmartPage() {
                 img: "/sellvia.png"
               },
               {
-                title: "AI Agent – Recruitment Assistant",
-                desc: "AI agent trained in recruitment that scrapes real-time web pages and provides intelligent answers.",
-                tag: "Technology",
-                img: "/agent.png"
+                title: "SUN – Solar Flower Experience",
+                desc: "Cinematic, scroll-driven product site for a 12-petal solar flower that follows the sun and powers a home.",
+                tag: "Interactive",
+                img: "/sun-solar.jpg"
               },
               {
                 title: "D-edge – Hotel Trading Platform",
@@ -296,7 +296,7 @@ export default function WoodmartPage() {
             </button>
             
             <button className="flex items-center gap-4 group">
-              <span className="font-semibold text-lg group-hover:text-green-400 transition">AI Agent – Recruitment Assistant</span>
+              <span className="font-semibold text-lg group-hover:text-green-400 transition">SUN – Solar Flower Experience</span>
               <div className="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center text-white group-hover:scale-110 transition">
                 <ArrowRight size={18} />
               </div>

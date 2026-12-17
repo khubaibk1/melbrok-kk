@@ -3,42 +3,47 @@
 import { motion } from "framer-motion"
 import Image from "next/image"
 import Link from "next/link"
+import { ArrowUpRight } from "lucide-react"
 import Navbar from "@/components/navbar"
 import Footer from "@/components/sections/footer"
 
 export default function ProjectsPage() {
   const projects = [
     {
-      title: "Sellvia – E-commerce Platform",
-      description: "Complete e-commerce solution with inventory management and analytics for modern businesses.",
-      image: "/sellvia.png",
-      tag: "Saas",
-      tagColor: "bg-green-500/20 text-green-400 border-green-500/30",
-      href: "/projects/sellvia"
+      title: "Melbro – AI Voice Agents",
+      description: "Private AI voice agents for websites, phone lines and apps that answer in English and Urdu, book appointments and hand off to your team.",
+      image: "/melbro.jpg",
+      tag: "AI VOICE AGENTS",
+      tagColor: "bg-orange-500/20 text-orange-400 border-orange-500/30",
+      href: "/projects/melbro",
+      liveUrl: "https://melbro.vercel.app/"
     },
     {
-      title: "D-edge – Hotel Trading Platform",
-      description: "Be a Member, Trade Hotels, and Enjoy the Membership Benefits with Tremor movement.",
-      image: "/d-edge.png",
-      tag: "HOTEL TRADING",
+      title: "911 Carrera 4S – Car Configurator",
+      description: "Concept car configurator: pick a paint and wheels, see the car update instantly from six angles, and watch the price change with every choice.",
+      image: "/porsche-911.jpg",
+      tag: "CAR CONFIGURATOR",
+      tagColor: "bg-red-500/20 text-red-400 border-red-500/30",
+      href: "/projects/911-configurator",
+      liveUrl: "https://porche-melbrok.vercel.app/"
+    },
+    {
+      title: "SUN – Solar Flower Experience",
+      description: "Cinematic, scroll-driven product site for a 12-petal solar flower that follows the sun and powers a home.",
+      image: "/sun-solar.jpg",
+      tag: "INTERACTIVE WEB",
+      tagColor: "bg-amber-500/20 text-amber-400 border-amber-500/30",
+      href: "/projects/sun",
+      liveUrl: "https://solar-melbrok.vercel.app/"
+    },
+    {
+      title: "Techinhouse – Smart House Systems",
+      description: "Cinematic smart-home website where lighting, climate, cinema and security come to life through full-screen video scenes.",
+      image: "/techinhouse.jpg",
+      tag: "SMART HOME",
       tagColor: "bg-blue-500/20 text-blue-400 border-blue-500/30",
-      href: "/projects/d-edge"
-    },
-    {
-      title: "AI Agent – Recruitment Assistant",
-      description: "AI agent trained in recruitment that scrapes real-time web pages and provides intelligent answers.",
-      image: "/agent.png",
-      tag: "AI ASSISTANT",
-      tagColor: "bg-purple-500/20 text-purple-400 border-purple-500/30",
-      href: "/projects/ai-agent"
-    },
-    {
-      title: "Woodmart – Modern E-commerce Platform",
-      description: "All category modern ecommerce project with comprehensive features and advanced functionality.",
-      image: "/ecommerce.png",
-      tag: "E-COMMERCE",
-      tagColor: "bg-purple-500/20 text-purple-400 border-purple-500/30",
-      href: "/projects/woodmart"
+      href: "/projects/techinhouse",
+      liveUrl: "https://techinhouse-melbrok.vercel.app"
     },
   ]
 
@@ -124,6 +129,16 @@ export default function ProjectsPage() {
                     </p>
                   </div>
                 </Link>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute top-4 right-4 z-10 inline-flex items-center gap-1 px-3 py-1 text-xs font-semibold rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-md hover:bg-white hover:text-black transition-colors"
+                  >
+                    Live site <ArrowUpRight size={12} />
+                  </a>
+                )}
               </motion.div>
             ))}
           </motion.div>

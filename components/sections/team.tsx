@@ -4,7 +4,6 @@ import { motion } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
 import Image from "next/image"
-import { ArrowRight } from "lucide-react"
 
 export default function Team() {
   const ref = useRef(null)
@@ -12,19 +11,24 @@ export default function Team() {
 
   const team = [
     {
+      name: "Muhammad Khalid",
+      role: "Chief Executive Officer",
+      image: "/muhammad-khalid.jpeg"
+    },
+    {
       name: "Khubaib Khalid",
-      role: "AI Development Lead",
-      image: "/ai-engineer.jpeg"
+      role: "Chief Technology Officer",
+      image: "/khubaib-khalid.jpeg"
     },
     {
       name: "Zohaib Khalid",
-      role: "Web Development Lead",
-      image: "/web-lead.jpeg"
+      role: "AI Development Lead",
+      image: "/zohaib-khalid.jpeg"
     },
     {
       name: "Abdul Rafay",
-      role: "App Development Lead",
-      image: "/flutter-developer.jpeg"
+      role: "Web & App Development Lead",
+      image: "/abdul-rafay.jpeg"
     },
     // {
     //   name: "Waleed Alam",
@@ -82,7 +86,7 @@ export default function Team() {
 
         {/* Team Grid */}
         <motion.div
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-16"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16"
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.8, delay: 0.5 }}
@@ -111,24 +115,6 @@ export default function Team() {
               </div>
             </motion.div>
           ))}
-        </motion.div>
-
-        {/* CTA Button */}
-        <motion.div
-          className="text-center mb-20"
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-          transition={{ duration: 0.8, delay: 1.0 }}
-        >
-          <motion.a
-            href="/team"
-            className="inline-flex px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all items-center gap-2 cursor-pointer"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <ArrowRight size={18} />
-            Meet the Team
-          </motion.a>
         </motion.div>
       </div>
 

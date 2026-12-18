@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/contact"
 
 export default function ContactHero() {
   return (
@@ -32,8 +33,15 @@ export default function ContactHero() {
           </Link>
           
           <div>
-            <p className="text-sm text-gray-400 mb-1">Give Us a Call:</p>
-            <p className="text-xl font-semibold">+923245935036</p>
+            <p className="text-sm text-gray-400 mb-1">WhatsApp Us:</p>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xl font-semibold hover:text-green-400 transition-colors"
+            >
+              {WHATSAPP_DISPLAY}
+            </a>
           </div>
         </div>
       </div>

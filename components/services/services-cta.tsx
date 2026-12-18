@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
 import { ArrowRight, MessageCircle, Calendar, Phone, Mail } from "lucide-react"
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/contact"
 
 export default function ServicesCTA() {
   const ref = useRef(null)
@@ -12,10 +13,11 @@ export default function ServicesCTA() {
   const contactMethods = [
     {
       icon: MessageCircle,
-      title: "Live Chat",
-      desc: "Get instant answers to your questions",
+      title: "WhatsApp Chat",
+      desc: `Message us on WhatsApp: ${WHATSAPP_DISPLAY}`,
       action: "Start Chat",
-      gradient: "from-green-500 to-emerald-500"
+      gradient: "from-green-500 to-emerald-500",
+      href: WHATSAPP_URL
     },
     {
       icon: Calendar,
@@ -27,9 +29,10 @@ export default function ServicesCTA() {
     {
       icon: Phone,
       title: "Call Us",
-      desc: "Speak directly with our experts",
+      desc: "Call our experts on WhatsApp",
       action: "Call Now",
-      gradient: "from-purple-500 to-pink-500"
+      gradient: "from-purple-500 to-pink-500",
+      href: WHATSAPP_URL
     },
     {
       icon: Mail,
@@ -127,13 +130,26 @@ export default function ServicesCTA() {
                 <h3 className="text-xl font-bold text-white mb-2">{method.title}</h3>
                 <p className="text-gray-300 text-sm mb-4">{method.desc}</p>
                 
-                <motion.button
-                  className={`w-full py-3 bg-gradient-to-r ${method.gradient} text-white rounded-lg font-semibold hover:shadow-lg transition-all`}
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  {method.action}
-                </motion.button>
+                {method.href ? (
+                  <motion.a
+                    href={method.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`block w-full py-3 bg-gradient-to-r ${method.gradient} text-white rounded-lg font-semibold hover:shadow-lg transition-all`}
+                    whileHover={{ scale: 1.02 }}
+                    whileTap={{ scale: 0.98 }}
+                  >
+                    {method.action}
+                  </motion.a>
+                ) : (
+                  <motion.button
+                    className={`w-full py-3 bg-gradient-to-r ${method.gradient} text-white rounded-lg font-semibold hover:shadow-lg transition-all`}
+                    whileHover={{ scale: 1.02 }}
+                    whileTap={{ scale: 0.98 }}
+                  >
+                    {method.action}
+                  </motion.button>
+                )}
               </motion.div>
             )
           })}
